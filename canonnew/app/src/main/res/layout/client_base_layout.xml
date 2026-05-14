@@ -1,0 +1,159 @@
+<androidx.core.widget.NestedScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:shimmer="http://schemas.android.com/apk/res-auto"
+    android:background="#F6F7F9"
+    android:id="@+id/scroll_view"
+    android:scrollbars="none">
+    <LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/dp_8">
+        <!--Top Container-->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingLeft="@dimen/dp_8"
+            android:paddingRight="@dimen/dp_8">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/baloo"
+                android:text="Corporate Business Solution"
+                android:textColor="@color/black_effective"
+                android:textSize="20sp"
+                android:typeface="monospace" />
+            <ImageView
+                android:id="@+id/logout_btn"
+                android:layout_width="@dimen/dp_50"
+                android:layout_height="@dimen/dp_40"
+                android:src="@drawable/signouticon"
+                android:layout_alignParentRight="true"
+                />
+        </RelativeLayout>
+        <!--Welcome-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_24"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Welcome"
+            android:textColor="@color/black"
+            android:textSize="22sp"
+            android:paddingLeft="@dimen/dp_8"/>
+        <!--First Recyclerview-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_24"
+            android:fontFamily="@font/poppins_light"
+            android:text="Select your details"
+            android:paddingLeft="@dimen/dp_8"/>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+        </androidx.recyclerview.widget.RecyclerView>
+        <!--Second Recyclerview-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select your machine details"
+            android:paddingLeft="@dimen/dp_8"
+            android:layout_marginTop="@dimen/dp_24"
+            android:fontFamily="@font/poppins_light"/>
+
+
+        <com.facebook.shimmer.ShimmerFrameLayout
+            android:id="@+id/shimmer_view_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            shimmer:duration="500"
+            android:visibility="gone">
+            <!-- Adding 7 rows of placeholders -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <include layout="@layout/data_placeholder_layout" />
+                <include layout="@layout/data_placeholder_layout" />
+            </LinearLayout>
+        </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+        </androidx.recyclerview.widget.RecyclerView>
+        <!--Third Recyclerview-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Job History"
+            android:layout_marginTop="@dimen/dp_24"
+            android:paddingLeft="@dimen/dp_8"
+            android:fontFamily="@font/poppins_light"/>
+        <TextView
+            android:id="@+id/create_job"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Job"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginRight="@dimen/dp_16"
+            android:layout_marginLeft="@dimen/dp_16"
+            android:padding="12dp"
+            android:fontFamily="@font/poppins_light"
+            android:gravity="center"
+            android:background="@color/primaryAccent_white"
+            android:textColor="@color/white"
+            android:visibility="gone"/>
+        <com.facebook.shimmer.ShimmerFrameLayout
+            android:id="@+id/shimmer_view_container1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            shimmer:duration="500"
+            android:visibility="gone">
+            <!-- Adding 7 rows of placeholders -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <include layout="@layout/data_placeholder_history_layout" />
+                <include layout="@layout/data_placeholder_history_layout" />
+                <include layout="@layout/data_placeholder_history_layout" />
+            </LinearLayout>
+        </com.facebook.shimmer.ShimmerFrameLayout>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_16">
+        </androidx.recyclerview.widget.RecyclerView>
+        <TextView
+            android:id="@+id/lblNoMachines"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="No machine added for this customer, please add it."
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:visibility="gone"
+            android:textColor="@color/primaryAccent_white"
+            />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+
+
+
+

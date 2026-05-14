@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.canonnew">
+
+    <!--
+         The ACCESS_COARSE/FINE_LOCATION permissions are not required to use
+         Google Maps Android API v2, but you must specify either coarse or fine
+         location permissions for the "MyLocation" functionality.
+    -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <uses-feature
+        android:glEsVersion="0x00020000"
+        android:required="true" />
+
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+    <uses-permission
+        android:name="android.permission.BIND_ACCESSIBILITY_SERVICE"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.RECEIVE_LAUNCH_BROADCASTS" />
+    <uses-permission
+        android:name="android.permission.INSTANT_APP_FOREGROUND_SERVICE"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <application
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:fullBackupOnly="false"
+        android:icon="@drawable/canon1logo"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@drawable/canon1logo"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="true"
+        tools:replace="android:allowBackup">
+
+        <!--
+             The API key for Google Maps-based APIs is defined as a string resource.
+             (See the file "res/values/google_maps_api.xml").
+             Note that the API key is linked to the encryption key used to sign the APK.
+             You need a different API key for each encryption key, including the release key that is used to
+             sign the APK for publishing.
+             You can define the keys for the debug and release targets in src/debug/ and src/release/.
+        -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+
+        <activity
+            android:name=".MapsActivity2"
+            android:label="@string/title_activity_maps2"></activity>
+        <activity
+            android:name=".Map.ImageViewActivity"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.AvailablestockActivity"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.AdminbranchActivity"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.SalesDashView"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.SalesDashList"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.AdminDashboardTechList"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.AdminTechDashboard"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.TechSales.TechSalesEstimateViewActivity"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.AddZoneAreaActivity"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.AdminAddCustomer"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.TechniciansalesBusExpense"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.TechnicianBusAllowance"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".MapsActivity22"
+            android:label="@string/title_activity_maps22" />
+        <activity
+            android:name=".ui.joblist.TechnicianTravelAllowance1"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.joblist.TechSalesExpenseActivity1"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.TechSales.TechNotInstrestedActivity"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".Map.TechSales.TechCallLaterActivity"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".Map.TechSales.TechSalesExpenseActivity"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity android:name=".Map.EndActivity" />
+        <!--
+             The API key for Google Maps-based APIs is defined as a string resource.
+             (See the file "res/values/google_maps_api.xml").
+             Note that the API key is linked to the encryption key used to sign the APK.
+             You need a different API key for each encryption key, including the release key that is used to
+             sign the APK for publishing.
+             You can define the keys for the debug and release targets in src/debug/ and src/release/.
+        -->
+        <activity
+            android:name=".Demomap"
+            android:label="@string/title_activity_demomap" />
+        <activity
+            android:name=".MapsActivity"
+            android:label="@string/title_activity_maps" />
+        <!--
+             The API key for Google Maps-based APIs is defined as a string resource.
+             (See the file "res/values/google_maps_api.xml").
+             Note that the API key is linked to the encryption key used to sign the APK.
+             You need a different API key for each encryption key, including the release key that is used to
+             sign the APK for publishing.
+             You can define the keys for the debug and release targets in src/debug/ and src/release/.
+        -->
+        <activity
+            android:name=".Map.TechSales.TechSalesViewActivity"
+            android:label="Job Details"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.ServiceDashboard"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.Customertechsales"
+            android:theme="@style/NoActionBar" />
+        <!--
+             The API key for Google Maps-based APIs is defined as a string resource.
+             (See the file "res/values/google_maps_api.xml").
+             Note that the API key is linked to the encryption key used to sign the APK.
+             You need a different API key for each encryption key, including the release key that is used to
+             sign the APK for publishing.
+             You can define the keys for the debug and release targets in src/debug/ and src/release/.
+        -->
+        <activity
+            android:name=".Map.Actiontaken"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.SuperAdminService"
+            android:theme="@style/NoActionBar" />
+        <!--
+             The API key for Google Maps-based APIs is defined as a string resource.
+             (See the file "res/values/google_maps_api.xml").
+             Note that the API key is linked to the encryption key used to sign the APK.
+             You need a different API key for each encryption key, including the release key that is used to
+             sign the APK for publishing.
+             You can define the keys for the debug and release targets in src/debug/ and src/release/.
+        -->
+        <activity
+            android:name=".MainActivity"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.GetSignature"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.admin.sales.AdminSalesActivity"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".ui.admin.AdminStartActivity"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".ui.machinelist.ClientViewActivity"
+            android:theme="@style/AppTheme.White" />
+        <activity
+            android:name=".ui.joblist.TechnicianTravelAllowance"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ChooseDesignationActivity"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.SplashActivity"
+            android:alwaysRetainTaskState="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.RegistrationActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar"
+            android:windowSoftInputMode="stateHidden|adjustResize|adjustPan" />
+        <activity
+            android:name=".ui.machinelist.MachineListActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.joblist.JoblistActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.OtpActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Map.SuperAdminSales"
+            android:label="Technician List"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".ui.createjob.CreateJobActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.admin.AdminCreateJobActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.MapsActivity11"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.joblist.TechnicianJobHomeActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.joblist.updatejob.UpdateJobActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.invoice.ProductActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.jobdetails.JobDetailsActivity"
+            android:label="Job Details"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.admin.joblist.AdminJobHomeActivity"
+            android:label="Admin Jobs"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".ui.invoice.ViewInvoiceActivity"
+            android:label="Invoice"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.joblist.FieldServiceReport"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.machinelist.ChooseCustomer"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.joblist.MapsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.admin.joblist.AdminEmployeeViewActvity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.admin.AdmSelectClientCreateJobActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".ui.joblist.ImageActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.joblist.InvoiceActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name=".ui.joblist.TechnicianAttendanceActivity"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.joblist.ExpenseActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.admin.SuperAdminHomeActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".ui.admin.AdminIndividualDetails"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.admin.AdminJobEstimateView"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.joblist.EstimationActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.joblist.TechnicianExpensesActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name=".ui.admin.AdminSalesSelectCreateJobActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.admin.AppointmentRegisterActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.joblist.TechStartActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.joblist.techsales.TechSalesActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.joblist.techsales.TechSaleServiceReport"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.joblist.techsales.EstimationSalesActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.admin.sales.AppointmentDetailsView"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".ui.admin.sales.AdminAppointmentEstimateView"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarAdmin" />
+        <activity
+            android:name=".ui.admin.sales.CallLaterActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".ui.admin.sales.NotInterestActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBar" />
+        <activity
+            android:name=".Map.SalesDashboard"
+            android:screenOrientation="portrait"
+            android:theme="@style/NoActionBarAdmin" />
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <provider
+            android:name=".webservice.GenericFileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/external_files" />
+        </provider>
+
+        <receiver
+            android:name=".receiver.SmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="12000">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name=".Map.restarter.RestartServiceBroadcastReceiver"
+            android:enabled="true"
+            android:exported="true"
+            android:label="StartMyServiceAtBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="uk.ac.shef.oak.activity_recognition.sensor_service.RestartSensor" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".Map.restarter.JobService"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <service
+            android:name=".Map.Updater.Service"
+            android:clearTaskOnLaunch="true"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance" />
+        <service
+            android:name=".LocationUpdatesService"
+            android:enabled="true"
+            android:exported="true"
+            android:foregroundServiceType="location" />
+
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+    </application>
+
+</manifest>

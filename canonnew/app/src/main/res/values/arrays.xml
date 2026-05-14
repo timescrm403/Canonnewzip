@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="billable_status">
+        <item>Billable</item>
+        <item>Service</item>
+
+    </string-array>
+</resources>
+
+
+  <!--  playstore:AIzaSyBRUJEf5KO5SkUz2hxmTQIhGGt235cMcic-->

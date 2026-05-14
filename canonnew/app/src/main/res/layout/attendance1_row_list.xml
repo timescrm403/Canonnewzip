@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#f2f2f2"
+    android:padding="8dp"
+    android:layout_margin="@dimen/dp_10"
+    android:layout_marginRight="@dimen/dp_10"
+    android:minWidth="120dp">
+
+
+    <RelativeLayout
+        android:id="@+id/top_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:layout_alignParentTop="true">
+
+        <TextView
+            android:id="@+id/action_type_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/dp_10"/>
+
+        <TextView
+            android:id="@+id/title_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:layout_below="@+id/action_type_id"
+            android:textColor="#000000"
+            android:textStyle="bold"/>
+
+        <ImageView
+            android:id="@+id/remove_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentRight="true"
+            android:layout_below="@+id/action_type_id"
+            android:src="@drawable/ic_cancel_black_24dp"/>
+
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:id="@+id/hideRow_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:visibility="visible"
+        android:layout_below="@id/top_id"
+        android:focusable="true"
+        android:focusableInTouchMode="true">
+
+        <TextView
+            android:id="@+id/price_id"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:hint="Price"
+            android:gravity="left"
+            android:fontFamily="@font/domine_bold"
+            android:inputType="number"
+            android:selectAllOnFocus="true"
+            android:layout_gravity="center"
+            />
+        <TextView
+            android:id="@+id/priceTextview_id"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:hint="Price"
+            android:gravity="left"
+            android:visibility="gone"
+            />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:weightSum="3"
+            android:layout_gravity="center">
+
+            <ImageView
+                android:id="@+id/decrement_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:src="@drawable/ic_remove_black_24dp"
+                android:layout_gravity="center"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/quantity_id"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="0"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:fontFamily="@font/domine_bold"
+                android:layout_gravity="center"/>
+
+            <ImageView
+                android:id="@+id/increment_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:src="@drawable/ic_add_black_24dp"
+                android:layout_gravity="center"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/itotal_id"
+            android:layout_width="10dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:layout_weight="1"
+            android:fontFamily="@font/domine_bold"
+            android:gravity="center"
+            android:text="0 Rs"
+            android:textColor="@color/text"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+
+    <Spinner
+        android:id="@+id/spinner_measure_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/hideRow_layout"
+        android:layout_margin="@dimen/dp_5"
+        android:visibility="gone"></Spinner>
+
+
+    <TextView
+        android:id="@+id/measurement_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Measurements"
+        android:layout_below="@+id/hideRow_layout"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_margin="@dimen/dp_5"
+        android:padding="8dp"
+        android:gravity="center"/>
+
+
+
+</RelativeLayout>

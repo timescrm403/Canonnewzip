@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/dp_10">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/dp_5"
+                    android:layout_marginLeft="@dimen/dp_10"
+                    android:layout_marginRight="@dimen/dp_10"
+                    android:layout_marginTop="@dimen/dp_10"
+                    android:padding="@dimen/dp_5"
+                    android:text="Product Code"
+                    android:textColor="@color/black"/>
+
+                <Spinner
+                    android:id="@+id/spinProductCode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp_10"
+                    android:layout_marginRight="@dimen/dp_10"
+                    android:entries="@array/job_status"
+                    android:textColor="@color/black"
+                    android:popupBackground="@color/btnColor"/>
+
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/txtDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:gravity="start"
+                android:hint="Description"
+                android:textColor="@color/black"
+                android:maxLines="1"/>
+
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/txtQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:gravity="start"
+                android:hint="Quantity"
+                android:textColor="@color/black"
+                android:maxLines="1"
+                android:inputType="number"/>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/txtRate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:gravity="start"
+                android:hint="Rate"
+                android:textColor="@color/black"
+                android:maxLines="1"
+                android:inputType="numberDecimal"/>
+
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:orientation="horizontal"
+                >
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="SGST / CGST"
+                    android:id="@+id/rdbSgst"
+                    android:checked="true"
+                    android:textColor="@color/black"/>
+                <RadioButton
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="IGST"
+                    android:id="@+id/rdbIgst"
+                    android:textColor="@color/black"/>
+            </RadioGroup>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/txtSGSTTaxableValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:gravity="start"
+                android:hint="SGST Taxable Value"
+                android:textColor="@color/black"
+                android:maxLines="1"
+                android:inputType="numberDecimal"/>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/txtCGSTTaxableValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:gravity="start"
+                android:hint="CGST Taxable Value"
+                android:textColor="@color/black"
+                android:maxLines="1"
+                android:inputType="numberDecimal"/>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/txtIGSTTaxableValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:gravity="start"
+                android:hint="IGST Taxable Value"
+                android:textColor="@color/black"
+                android:maxLines="1"
+                android:inputType="numberDecimal"/>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/txtAmount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:gravity="start"
+                android:hint="Amount"
+                android:textColor="@color/black"
+                android:maxLines="1"
+                android:inputType="numberDecimal"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/toolbar"
+        android:text="Add Product"
+        android:layout_gravity="center"
+        android:textColor="@android:color/white"
+        android:id="@+id/btnAddProduct"
+        android:padding="@dimen/dp_10"
+        android:layout_margin="@dimen/dp_10"
+        />
+
+</LinearLayout>

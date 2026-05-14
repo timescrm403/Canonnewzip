@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/dp_10"
+    tools:context="com.canonnew.ui.joblist.TechnicianExpensesActivity">
+    <ScrollView
+        android:scrollbars="none"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentLeft="true"
+            android:orientation="vertical"
+            android:layout_marginLeft="12dp"
+            android:layout_marginRight="12dp"
+            android:focusable="true"
+            android:focusableInTouchMode="true">
+            <TextView
+                android:id="@+id/expensetitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="22sp"
+                android:text="Bus  Expenses"
+                android:gravity="left"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:fontFamily="@font/alegreya_sc"
+                android:textColor="@color/text"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!--EmployeeName-->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_weight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Employee"
+                        android:textColor="#808080"
+                        android:fontFamily="@font/domine_bold"
+                        android:textSize="15sp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#808080"
+                        android:layout_margin="2dp"
+                        android:id="@+id/empname"
+                        android:fontFamily="@font/domine_bold"
+                        android:textSize="15sp"/>
+                    />
+                </LinearLayout>
+
+                <!--Date-->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_weight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Date"
+                        android:textColor="#808080"
+                        android:fontFamily="@font/domine_bold"
+                        android:textSize="15sp"/>
+                    <TextView
+                        android:id="@+id/date_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="@dimen/dp_30"
+                        android:textColor="#595959"
+                        android:visibility="visible"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="@font/domine_bold"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!--AdvanceAmount-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                >
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Advance Amount"
+                    android:textColor="#808080"
+                    android:fontFamily="@font/domine_bold"
+                    android:textSize="15sp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#808080"
+                    android:layout_margin="2dp"
+                    android:id="@+id/advanceamount"
+                    android:fontFamily="@font/domine_bold"
+                    android:textSize="15sp"
+                    />
+                />
+            </LinearLayout>
+
+
+            <!--TransactionType-->
+            <LinearLayout
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Transaction Type"
+                    android:textColor="#808080"
+                    android:fontFamily="@font/domine_bold"
+                    android:textSize="15sp"/>
+                <Spinner
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/transactiontype"
+                    android:textColor="#595959"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/domine_bold"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+            <!--description-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Description"
+                    android:textColor="#808080"
+                    android:fontFamily="@font/domine_bold"
+                    android:textSize="15sp"/>
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/description"
+                    android:textColor="#595959"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/domine_bold"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/busamount"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:weightSum="2"
+                android:visibility="visible"
+                android:layout_margin="10dp"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Amount"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/domine_bold"
+                    android:textSize="15sp"
+                    android:layout_weight="1"
+                    android:layout_gravity="center"/>
+                <EditText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:selectAllOnFocus="true"
+                    android:id="@+id/amount"
+                    android:textColor="#595959"
+                    android:inputType="number"
+                    android:textSize="16sp"
+                    android:gravity="left"
+                    android:fontFamily="@font/domine_bold"
+                    android:layout_weight="1"
+                    android:hint="Enter amount"
+                    />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/creditoramount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_margin="10dp"
+                android:visibility="gone"
+                >
+
+                <LinearLayout
+                    android:id="@+id/titlelay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    >
+
+                    <TextView
+                        android:id="@+id/title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Return Amount to Company"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/domine_bold"
+                        android:textSize="15sp"/>
+
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    android:layout_marginTop="@dimen/dp_5"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    >
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Amount"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/domine_bold"
+                        android:textSize="15sp"
+                        android:layout_weight="1"
+                        android:layout_gravity="center"/>
+                    <EditText
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:selectAllOnFocus="true"
+                        android:id="@+id/amount1"
+                        android:textColor="#595959"
+                        android:inputType="number"
+                        android:textSize="16sp"
+                        android:gravity="left"
+                        android:fontFamily="@font/domine_bold"
+                        android:layout_weight="1"
+                        android:hint="Enter amount"
+                        />
+                </LinearLayout>
+
+
+
+            </LinearLayout>
+
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_gravity="center"
+                android:text="Update"
+                android:layout_marginLeft="6dp"
+                android:layout_marginRight="6dp"
+                android:layout_marginTop="20dp"
+                android:id="@+id/update_id"
+                android:background="#FD5554"
+                android:textColor="@color/white"
+                android:fontFamily="@font/alegreya_sc"
+                android:layout_alignParentBottom="true"
+                />
+
+        </LinearLayout>
+
+
+
+    </ScrollView>
+
+</RelativeLayout>

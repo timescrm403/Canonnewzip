@@ -1,0 +1,157 @@
+<resources>
+    <integer-array name="status">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>11</item>
+        <item>12</item>
+        <item>31</item>
+        <item>98</item>
+        <item>99</item>
+    </integer-array>
+
+    <integer-array name="status_2">
+        <item>12</item>
+        <item>21</item>
+        <item>98</item>
+        <item>100</item>
+    </integer-array>
+    <string name="permission_denied_explanation">Permission was denied, but is needed for core
+        functionality.</string>
+    <string name="launch_activity">Launch activity</string>
+    <string name="location_unknown">Location unknown</string>
+    <string name="location_updates_label">Location Updates</string>
+
+    <string name="permission_rationale">Location permission is needed for core functionality</string>
+
+    <string name="settings">Settings</string>
+    <string name="ok">OK</string>
+    <string name="request_location_updates">Request location updates</string>
+    <string name="remove_location_updates">Remove location updates</string>
+
+    <string name="location_updated">Location Updated: %1$s</string>
+    <string name="app_name">Canon Corporate Business Solutions</string>
+    <string name="radio_button_client">Client</string>
+    <string name="radio_button_technician">Technician</string>
+    <string name="registration_enter_your_details_to_get_started">Enter your details to get started</string>
+    <string name="registration_enter_your_name">Enter Name</string>
+    <string name="registration_enter_your_email">Enter your Email</string>
+    <string name="registration_enter_your_mobile_no">Enter your mobile number</string>
+    <string name="registration_enter_password">Enter Password</string>
+    <string name="button_registration_next">Login</string>
+    <string name="button_requre_service">Require Service</string>
+    <string name="otp_text">Sit back and relax! while we verify your mobile number.</string>
+    <string name="enter_otp">(Enter the OTP below incase if we fail to detect the SMS automatically)</string>
+    <string name="login">Login</string>
+    <string name="submit">Submit</string>
+    <string name="list_of_machines">List of Machines</string>
+    <string name="nature_of_complient">Nature of Complaint</string>
+    <string name="description_about_complient">Write small Description about Complaint</string>
+    <string name="enter_descriptions_here">Enter description here</string>
+    <string name="job_type">Job Type</string>
+    <string name="main_complient">Main Complaint</string>
+    <string name="part_complient">Part Complaint</string>
+    <string name="priority">Priority</string>
+    <string name="received_by">Received By</string>
+    <string name="technician">Technician</string>
+    <string name="manager">Manager</string>
+
+    <string name="create_job">Create Job</string>
+    <string name="powered_by">Powered by <b>TIMES PARTNER SERVICES\n</b>Version 1.9.2</string>
+    <string name="powered_by1">Powered by \n<b>TIMES PARTNER SERVICES</b></string>
+    <string name="string_internet_connection_not_available">Internet Connection Not Available</string>
+    <string name="string_some_thing_wrong">Something went wrong.</string>
+    <string name="internal_storage">Internal storage</string>
+    <string name="chooser_title">Choose Files</string>
+    <string name="title_location_permission"> Permission required</string>
+
+    <string name="text_location_permission">This App collects location data to monitor your work and task when the app is closed.Allow location access to continue.</string>
+
+    <string name="goto_settings">GO-TO SETTINGS</string>
+
+    <string name="Rs">Total Price (Rs.)</string>
+
+    <string name="frequentlyAQs">
+
+
+     <![CDATA[
+     <html>
+     <head>
+     </head>
+     <body style="text-align:justify;color:black;background-color:white;">
+
+     <p>"<b><font size="4" color="#F4C600" weight:"bold">Terms & Conditions</font></b></p>
+
+     <p><b>Scope of Supply</b> : The Scope includes only supply at destinations in Hyderabad.</p>
+
+      <p><b>Purchase Order</b> : Po to be raised in the name of <b>"City Power Point"</b> 3-5-152,Narayanaguda Hyderabad -500029  <br/>GSTN:36AMAPK0450G1ZJ</p>
+
+
+       <p><b>Our Bank Details</b> : HIMA POWER,C?A :0562 232 0000351,IFSC :HDFCC000562 HDFC BANK,Barkatpura,Hyderabad,TELANGANA -500 029</p>
+
+       <p><b>Prices</b> : As shown above applicable GST</p>
+
+       <p><b>Payment Terms</b> : After Delivery</p>
+
+       <p><b>Delivery</b> : Within 2 to 3 weeks from the date of receipt of technically & commercially clear Purchase Order</p>
+
+       <p><b>Price Validity</b> : The offer is valid upto 30 Days</p>
+
+       <p><b>Warranty</b> : As shown above and Extra charges applicable in case of damage to rental products</p>
+
+
+
+
+     </body>
+
+]]>
+     </string>
+
+    <string name="title_activity_maps12">Map</string>
+
+    <string name="title_activity_maps13">Map</string>
+    <string name="title_activity_maps20">Map</string>
+
+    <string name="title_activity_maps14">Map</string>
+    <string name="title_activity_maps">Map</string>
+    <string name="title_activity_demomap">Map</string>
+    <string-array name="job_status">
+        <item>Open</item>
+        <item>Reopen</item>
+        <item>Redated</item>
+        <item>Allocated</item>
+        <item>In-Progress</item>
+        <item>Completed</item>
+        <item>Cancelled</item>
+        <!--<item>Closed</item>-->
+    </string-array>
+    <string-array name="reason">
+        <item>Re-installation</item>
+        <item>Electrical Problem</item>
+        <item>Not Allowed</item>
+        <item>Door Lock Appointment Cancel</item>
+        <item>Not Allocated</item>
+        <item>Communication Problem</item>
+        <item>Rate Negotiation</item>
+        <item>No Stock Availability</item>
+        <item>Out of Station</item>
+        <item>Not Satisfaction</item>
+        <item>Spare Missing</item>
+        <item>Appointment Given</item>
+        <item>OK</item>
+    </string-array>
+    <string-array name="job_status_2">
+        <item>In-Progress</item>
+        <item>Completed</item>
+        <item>Cancelled</item>
+        <item>Re Assign</item>
+    </string-array>
+    <string-array name="page_status">
+        <item>OTP</item>
+        <item>SIGNATURE</item>
+
+    </string-array>
+    <string name="title_activity_maps22">Map</string>
+    <string name="title_activity_maps2">Map</string>
+
+</resources>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#ffffff"
+    android:padding="8dp"
+    android:layout_margin="@dimen/dp_10"
+    android:layout_marginRight="@dimen/dp_10"
+    android:minWidth="120dp">
+
+    <RelativeLayout
+        android:id="@+id/top_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:layout_alignParentTop="true">
+
+        <TextView
+            android:id="@+id/title_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:textColor="#000000"
+            android:textStyle="bold"/>
+
+        <ImageView
+            android:id="@+id/remove_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentRight="true"
+            android:src="@drawable/ic_cancel_black_24dp"/>
+
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:id="@+id/hideRow_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:visibility="visible"
+        android:layout_below="@id/top_id"
+        android:focusable="true"
+        android:focusableInTouchMode="true">
+
+        <EditText
+            android:id="@+id/price_id"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:hint="Price"
+            android:gravity="left"
+            android:fontFamily="@font/domine_bold"
+            android:inputType="number"
+            android:selectAllOnFocus="true"
+            android:layout_gravity="center"
+            />
+        <TextView
+            android:id="@+id/priceTextview_id"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:hint="Price"
+            android:gravity="left"
+            android:visibility="gone"
+            />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:weightSum="3"
+            android:layout_gravity="center">
+
+            <ImageView
+                android:id="@+id/decrement_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:src="@drawable/ic_remove_black_24dp"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/quantity_id"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="0"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:fontFamily="@font/domine_bold"
+                android:layout_gravity="center"/>
+
+            <ImageView
+                android:id="@+id/increment_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:src="@drawable/ic_add_black_24dp"
+                android:layout_gravity="center"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/itotal_id"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textColor="@color/text"
+            android:fontFamily="@font/domine_bold"
+            android:layout_gravity="center"
+            android:text="0 Rs"
+            android:gravity="center"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+
+</RelativeLayout>

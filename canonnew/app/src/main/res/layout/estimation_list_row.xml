@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#f2f2f2"
+    android:padding="@dimen/dp_10"
+    android:layout_margin="@dimen/dp_10">
+
+    <LinearLayout
+        android:id="@+id/linear_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentTop="true">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Description :"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/desript_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="text"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:textColor="@color/black"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/Relative_Layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/linear_id"
+        android:layout_marginRight="@dimen/dp_10"
+       >
+
+        <TextView
+            android:id="@+id/hsn_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:text="text"
+            android:textColor="@color/black"
+            />
+
+        <TextView
+            android:id="@+id/qty_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentEnd="true"
+            android:text="text"
+            android:layout_marginRight="@dimen/dp_10"
+            android:textColor="@color/black"/>
+
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/Relative_Layout"
+        android:layout_marginRight="@dimen/dp_10"
+        >
+
+        <TextView
+            android:id="@+id/rate_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:text="text"
+            android:textColor="@color/black"
+            />
+
+        <TextView
+            android:id="@+id/tax_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="text"
+            android:textColor="@color/black"
+            />
+
+        <TextView
+            android:id="@+id/total_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentEnd="true"
+            android:text="text"
+            android:layout_marginRight="@dimen/dp_10"
+            android:textColor="@color/black"/>
+
+
+    </RelativeLayout>
+
+</RelativeLayout>
+

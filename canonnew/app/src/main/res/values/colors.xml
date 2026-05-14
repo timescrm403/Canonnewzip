@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#ffffff</color>
+
+    <color name="colorPrimaryDark">#2E0FFF</color>
+    <color name="colorAccent">#2E0FFF</color>
+
+    <color name="btnColor">#FFC107</color>
+    <color name="black">#000</color>
+    <color name="black_effective">#8F000000</color>
+    <color name="color">#2E0FFF</color>
+    <color name="toolbar">#FE0000</color>
+    <color name="red">#FD5554</color>
+    <color name="yellow">#FFC107</color>
+    <color name="trans">#8F000000</color>
+    <color name="gradientblue">#2396F1</color>
+    <color name="gradientblueDark">#1877D3</color>
+    <color name="admintheme">#9C01B4</color>
+    <color name="textColor">#F2918F8F</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="silver">#797878</color>
+    <color name="background">#dddddd</color>
+    <color name="primaryColor_white">#ffffff</color>
+    <color name="primaryColorDark_white">#ffffff</color>
+    <color name="primaryAccent_white">#FE0000</color>
+    <color name="text">#FE0000</color>
+    <color name="primaryColorDark_halfwhite">  #F6F7F9</color>
+
+    <color name="gradienttext">#FE0000</color>
+
+    <color name="gradienttext1">#FE0000</color>
+    <color name="maroon">#5A1B30</color>
+
+
+</resources>
+
+
+<!--
+<resources>
+ <color name="color">#FF0F4A8B</color>
+// <color name="colorPrimaryDark">#303F9F</color>
+<color name="colorPrimary">#f9285a</color>
+<color name="colorPrimaryDark">#DF214F</color>
+<color name="colorAccent">#536DFE</color>
+
+<color name="btnColor">#FFC107</color>
+<color name="white">#FFF</color>
+<color name="black">#000</color>
+<color name="black_effective">#8F000000</color>
+</resources>
+-->

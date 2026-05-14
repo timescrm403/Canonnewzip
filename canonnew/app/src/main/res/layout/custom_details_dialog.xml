@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="10dp"
+    android:orientation="vertical">
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/dname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/dp_50"
+        android:layout_marginRight="@dimen/dp_50"
+        android:textColor="@color/colorAccent"
+        android:gravity="start"
+        android:hint="Enter Name"
+        android:maxLines="1"
+        android:inputType="textCapSentences"
+        android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz."
+        android:imeOptions="actionNext"
+        android:singleLine="true"
+        />
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/dmobile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/dp_50"
+        android:layout_marginRight="@dimen/dp_50"
+        android:textColor="@color/colorAccent"
+        android:gravity="start"
+        android:hint="Enter Mobile Number"
+        android:maxLines="1"
+        android:inputType="phone"
+        android:imeOptions="actionDone"
+        android:singleLine="true"/>
+</LinearLayout>

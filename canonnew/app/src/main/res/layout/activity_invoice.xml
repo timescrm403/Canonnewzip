@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="@font/domine_bold"
+        android:text="OBSERVATION"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        android:padding="8dp"
+        android:textStyle="bold"
+        android:layout_alignParentTop="true"/>
+
+    <!--Top View-->
+    <LinearLayout
+        android:id="@+id/topview_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/title"
+        android:weightSum="3"
+        >
+        <!--Observation choose service-->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_weight="1">
+
+
+            <ImageView
+                android:id="@+id/observation_id"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/add"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/domine_bold"
+                android:text="Add"
+                android:textColor="#595959"
+                android:gravity="center"
+                app:fontFamily="@font/alegreya_sc"
+                android:textSize="14sp"
+                android:layout_gravity="center"/>
+
+        </LinearLayout>
+
+        <!--Action Taken  hardware-->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone"
+            android:layout_weight="1">
+
+
+            <ImageView
+                android:id="@+id/action_id"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/add"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/domine_bold"
+                android:text="Action Taken"
+                android:gravity="center"
+                android:textColor="#595959"
+                app:fontFamily="@font/alegreya_sc"
+                android:textSize="14sp"
+                android:layout_gravity="center"/>
+
+        </LinearLayout>
+
+        <!--Type-->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone"
+            android:layout_weight="1">
+
+
+            <ImageView
+                android:id="@+id/type_id"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/add"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/domine_bold"
+                android:text="Type"
+                android:textColor="#595959"
+                app:fontFamily="@font/alegreya_sc"
+                android:gravity="center"
+                android:textSize="14sp"
+                android:layout_gravity="center"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!--Type textview-->
+    <LinearLayout
+        android:id="@+id/typeview_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@+id/topview_id"
+        android:visibility="gone"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10">
+
+        <EditText
+            android:id="@+id/manobse_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Observation"/>
+
+        <EditText
+            android:id="@+id/actiontext_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Action Taken"/>
+
+    </LinearLayout>
+
+    <!--hide layout-->
+
+    <LinearLayout
+        android:id="@+id/hidelayou_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@+id/typeview_id"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/action"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="4dp"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:maxLines="10"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:layout_weight="1"
+            android:scrollbars="vertical"
+            android:layout_marginLeft="6dp"
+            android:id="@+id/actioncode"
+            android:visibility="visible"
+            android:padding="@dimen/dp_5"
+            android:textColor="@color/black_effective"/>
+
+        <TextView
+            android:id="@+id/obse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="2dp"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:maxLines="10"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:scrollbars="vertical"
+            android:layout_marginLeft="6dp"
+            android:id="@+id/service_code"
+            android:padding="@dimen/dp_5"
+            android:visibility="visible"
+            android:textColor="@color/black_effective"/>
+
+    </LinearLayout>
+
+
+        <!--Recycler View-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_below="@+id/hidelayou_id"
+            android:layout_above="@+id/hideTotal_id">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/Recyler_View"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+            </androidx.recyclerview.widget.RecyclerView>
+
+        </LinearLayout>
+
+        <LinearLayout
+        android:id="@+id/hideTotal_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginRight="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/dp_10"
+       android:layout_above="@+id/bottom">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/domine_bold"
+            android:text="Total"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/amount_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/domine_bold"
+            android:text=""
+            android:gravity="end"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:textStyle="bold"
+            />
+
+
+    </LinearLayout>
+
+        <!--BottomView-->
+
+        <LinearLayout
+        android:id="@+id/bottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true"
+        >
+
+        <Button
+            android:id="@+id/addBill_id"
+            android:layout_width="match_parent"
+            android:layout_alignParentBottom="true"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:text="Add Bill"
+            android:layout_marginBottom="8dp"
+            android:background="#FD5554"
+            android:textColor="@color/white"
+            app:fontFamily="@font/alegreya_sc"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_marginRight="@dimen/dp_10">
+
+        </Button>
+
+    </LinearLayout>
+
+
+</RelativeLayout>

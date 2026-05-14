@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#32C5C4C4"
+    android:id="@+id/rela"
+    >
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Customer Signature"
+        android:id="@+id/cs"
+        android:textColor="#2E0FFF"
+        android:layout_margin="5dp"
+        android:background="#fff"
+        android:paddingRight="10dp"
+        android:drawableRight="@drawable/ic_keyboard_arrow_down_black_24dp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/lincs1"
+        android:background="#ffffff"
+        android:layout_below="@+id/cs"
+        android:visibility="gone"
+        android:orientation="vertical">
+    <ImageView
+        android:id="@+id/clear1"
+        android:layout_width="50dp"
+        android:layout_height="30dp"
+        android:src="@drawable/ic_refresh_red"
+        android:layout_marginRight="10dp" />
+
+
+
+    <LinearLayout
+        android:id="@+id/mysignature"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_below="@+id/clear1"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="10dp"
+        android:orientation="horizontal"
+        android:background="@drawable/black_editext_grad"
+        >
+    </LinearLayout>
+   <!-- android:layout_above="@+id/bottom_id"
+    android:layout_below="@+id/clear1"-->
+
+
+    <EditText
+        android:id="@+id/name_id"
+        android:layout_below="@+id/mysignature"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_marginBottom="@dimen/dp_5"
+        android:hint="Enter Name"
+        android:lines="1"
+        android:inputType="text"
+        android:imeOptions="actionNext"
+        android:padding="@dimen/dp_10"
+        android:background="@drawable/black_editext_grad"/>
+
+        <EditText
+            android:id="@+id/mobile"
+            android:layout_below="@+id/mysignature"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginBottom="@dimen/dp_5"
+            android:hint="Enter Mobile Number"
+            android:lines="1"
+            android:maxLength="10"
+            android:inputType="number"
+            android:imeOptions="actionDone"
+            android:padding="@dimen/dp_10"
+            android:background="@drawable/black_editext_grad"/>
+
+</LinearLayout>
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Technician Signature"
+        android:id="@+id/ts"
+        android:textColor="#2E0FFF"
+        android:layout_below="@+id/lincs1"
+        android:layout_margin="5dp"
+        android:background="#fff"
+        android:paddingRight="10dp"
+        android:drawableRight="@drawable/ic_keyboard_arrow_down_black_24dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/lincs2"
+        android:layout_below="@+id/ts"
+        android:background="#ffffff"
+        android:visibility="gone"
+        android:orientation="vertical">
+    <ImageView
+        android:id="@+id/clear2"
+        android:layout_width="50dp"
+        android:layout_height="30dp"
+        android:src="@drawable/ic_refresh_red"
+        android:layout_marginRight="10dp"
+
+       />
+    <LinearLayout
+        android:id="@+id/mysignature1"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:orientation="horizontal"
+        android:background="@drawable/black_editext_grad"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="10dp"
+        >
+    </LinearLayout>
+    <!-- android:layout_above="@+id/bottom_id"
+     android:layout_below="@+id/clear1"-->
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/bottom_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true"
+        android:gravity="bottom"
+        android:focusable="true"
+
+        android:layout_below="@+id/lincs2"
+        android:focusableInTouchMode="true">
+
+
+       <!-- <EditText
+            android:id="@+id/name_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginBottom="@dimen/dp_5"
+            android:hint="Enter Name"
+            android:padding="@dimen/dp_10"
+            android:background="@drawable/black_editext_grad"/>-->
+
+
+        <Button
+            android:id="@+id/clear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clear"
+            android:background="#FD5554"
+            android:textColor="@color/white"
+            android:layout_margin="@dimen/dp_10"
+            android:visibility="gone"/>
+
+        <Button
+            android:id="@+id/save"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="save"
+            android:background="#FD5554"
+            android:textColor="@color/white"
+            android:visibility="gone"/>
+
+        <Button
+            android:id="@+id/id_update"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_gravity="bottom"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginBottom="4dp"
+            android:background="#FD5554"
+            android:text="Update"
+            android:textColor="@color/white" />
+    </LinearLayout>
+
+
+</RelativeLayout>
+
